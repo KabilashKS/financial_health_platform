@@ -1,0 +1,38 @@
+{
+  "name": "financial-health-platform",
+  "version": "1.0.0",
+  "description": "AI-powered financial health analysis platform for SMEs",
+  "main": "index.js",
+  "scripts": {
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "deploy": "npm run build && vercel --prod",
+    "backend": "cd backend && python3 -m uvicorn api.main:app --host 0.0.0.0 --port 8000"
+  },
+  "keywords": [
+    "financial-analysis",
+    "sme",
+    "fintech",
+    "health-report",
+    "investor-report",
+    "ai-powered"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/financial-health-platform.git"
+  },
+  "homepage": "https://your-app-url.vercel.app",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "vercel": "^28.0.0"
+  }
+}
